@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgb(0, 0, 0);
+}
+
+.title {
+  font-size: 46px;
+  font-weight: 500;
+}
+
+button {
+  background-color: rgb(130, 96, 194);
+  border: none;
+  color: rgb(255, 255, 255);
+  padding: 8px 14px;
+  text-align: center;
+  font-family: "Exo 2", sans-serif;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  margin: 3px;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: rgb(117, 83, 179);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Task №1 */
+.first-timer {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 25px;
+  font-family: "Exo 2", sans-serif;
+  width: 350px;
+  height: 200px;
+  background-color: rgb(226, 231, 243);
+  text-align: center;
+  border: solid 1px #b4b2c0;
+}
+
+/* Task №2 */
+.second-timer {
+  font-size: 30px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.animate {
+  color: rgb(206, 0, 0);
+  transform: scale(1.5);
+}
